@@ -9,4 +9,4 @@ jobs:
       contents: read
     uses: Demiurg-AU/rust-cicd-core/.github/workflows/check-crate.yml@f5a73177237cc572eb1e5ca9378ba3a992eee50a
     with:
-      template-sha: f5a73177237cc572eb1e5ca9378ba3a992eee50a
+      template-sha: main
