@@ -7,6 +7,6 @@ jobs:
   check:
     permissions:
       contents: read
-    uses: Demiurg-AU/rust-cicd-core/.github/workflows/check-crate.yml@f92751cca06699ade24834aa3c575ecec131a146
+    uses: Demiurg-AU/rust-cicd-core/.github/workflows/check-crate.yml@867113d815816e6d61b4d0e3559e51ad0686ed4d
     with:
       template-sha: main
