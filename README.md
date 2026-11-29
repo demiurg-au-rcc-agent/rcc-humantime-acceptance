@@ -23,6 +23,18 @@ Features:
 * Parses and formats timestamp in `rfc3339` format: `2018-01-01T12:53:00Z`
 * Parses timestamps in a weaker format: `2018-01-01 12:53:00`
 
+Duration parsing
+----------------
+
+Parse a human-readable duration into `std::time::Duration`:
+
+```rust
+use std::time::Duration;
+
+let duration = humantime::parse_duration("2h 30min").unwrap();
+assert_eq!(duration, Duration::from_secs(9_000));
+```
+
 Timestamp parsing/formatting is super-fast because format is basically
 fixed.
 
